@@ -1,0 +1,14 @@
+# Tokenizer Comparison Project - Required Dependencies
+
+# Hugging Face Transformers library for pretrained tokenizers
+transformers>=4.30.0
+
+# SentencePiece tokenizer (required for XLM-R)
+sentencepiece>=0.1.99
+
+# PyTorch or TensorFlow (choose one based on your preference)
+# Transformers will use the available backend automatically
+torch>=2.0.0
+
+# Optional but recommended for better performance
+# accelerate>=0.20.0

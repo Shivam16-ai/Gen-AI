@@ -1,0 +1,5 @@
+# Token Economics Project - Required Dependencies
+# This project estimates LLM token costs and rate limits before building features
+
+# Environment variable management
+python-dotenv>=1.0.0
